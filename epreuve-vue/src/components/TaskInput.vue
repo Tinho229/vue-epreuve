@@ -17,7 +17,7 @@
     <button  :disabled="inputValue == ''"> Ajouter</button>
   </form>
   <ul>
-    <li v-for="task in allTask" :key="task">{{ task.title }}<button>Supprimer</button></li>
+    <li v-for="task in allTask" :key="task"><span>{{ task.title }}</span><button>Supprimer</button></li>
   </ul>
   </div>
 
@@ -36,7 +36,56 @@
     flex-direction: column;
   }
 
-  ul li button {
-    border-color: ;
+  form button {
+    padding: 10px;
+    width: 50%;
+    border-radius: 10px;
+    outline: none ;
+    border-style: solid;
+    color: white;
+    background-color: transparent;
+
+  }
+
+  form button:hover {
+    background-color: transparent;
+    border-style: solid;
+    outline: none ;
+  }
+
+  input {
+
+    border-color: #18C8FF #18C8FF #933FFE  #933FFE ;
+    outline: none ;
+    padding: 10px ;
+    border-radius: 10px ;
+    background-color: transparent
+  }
+
+  input:focus {
+    color: white;
+
+  }
+
+  input::placeholder {
+    color: wheat
+  }
+  ul  {
+    display: flex ;
+    flex-direction: column ;
+    gap: 15px
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+  }
+
+  span {
+    color: white;
+    font-size: 25px;
   }
 </style>
