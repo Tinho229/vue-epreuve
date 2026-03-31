@@ -1,0 +1,445 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root {
+    --color-main : white ;
+    --color-para : rgba(137, 140, 169, 1) ;
+
+}
+
+* {
+    box-sizing : border-box ;
+    padding : 0 ;
+    margin: 0;
+    color: var(--color-main);
+    font-family: 'Inter' , sans-serif;
+}
+
+body {
+    background-color: #0B0B0F;
+  
+}
+
+a {
+    text-decoration: none ;
+    cursor: pointer;
+}
+
+li  {
+    list-style: none;
+}
+
+.hero {
+    display: flex;
+    align-items: center; 
+    flex-wrap: wrap;
+    gap: 186px;
+    
+    
+    
+}
+.hero  .header-nav-links {
+    margin-left: 520px;
+    font-weight: 600;
+    font-size: 14px; 
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+}
+.hero .header-action {
+    margin: 20px 0;
+    display: flex;
+    gap: 12px;
+   
+    
+    
+    
+}
+.hero .header-action a {
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 1px solid  white; 
+    font-weight: 600;
+    text-align: center;
+    font-size: 16px;
+}
+.hero .header-action a:nth-of-type(2) {
+    background: linear-gradient(-150deg , #18C8FF  , #933FFE 80%);
+}
+
+.hero .header-action a:nth-of-type(1):hover {
+    background: linear-gradient(-150deg , #18C8FF  , #933FFE 80%);
+}
+
+main .main-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 330px;
+    text-align: center;
+    gap: 72px;
+    
+}
+
+
+/*************************** MAIN ************************************************/
+
+main .main-title h1 {
+    font-size: 85px;
+     text-align: center;
+     font-weight: 900;
+}
+
+
+main .main-title a {
+    padding: 17px 30px;
+    background: linear-gradient(-150deg , #18C8FF  , #933FFE 80%);
+    border-radius: 10px;
+
+}
+
+.card-authentifaction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 5px ;
+    padding-bottom: 10px ;
+}
+
+.card-authentifaction .card-authentifaction-option {
+    width: 380px;
+    background-color: #1A1B23;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+    gap: 32px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+
+.card-authentifaction .card-authentifaction-option .card-authentifaction-option-one {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-authentifaction .card-authentifaction-option .card-authentifaction-option-one div {
+    width: 80px;
+    height: 80px;
+    border: 50%;
+    background:  radial-gradient(circle , #8470FF , #865CFF00);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+    border-radius: 50%;
+}
+
+.card-authentifaction .card-authentifaction-option .card-authentifaction-option-one div i {
+    backdrop-filter: blur(10px);
+}
+
+.card-authentifaction .card-authentifaction-option .card-authentifaction-option-one  h3 {
+    font-weight: 800;
+    font-size: 32px;
+    
+}
+
+.card-authentifaction .card-authentifaction-option .card-authentifaction-option-one  p {
+   line-height: 150%;
+    font-size: 16px;
+    color: var(--color-para); 
+}
+.card-authentifaction .card-authentifaction-option  a {
+    color: rgba(185, 130, 255, 1);
+}
+.card-authentifaction .card-authentifaction-option  a::after {
+    content: " →";
+    display: inline-block;
+    
+    
+}
+
+.investing {
+    padding: 120px 330px;
+    text-align: center;
+    
+}
+
+.investing .main-investing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center  ;
+    align-items: center;
+    gap: 32px;
+}
+
+.investing .main-investing  .main-investing-title , .customer .custormer-action .customer-action-title , .cryto-investing .cryto-investing-action .cryto-investing-action-title, .transmission .transmission-action h2{
+    font-weight:900 ;
+    line-height: 130%;
+    font-size: 50px;
+}
+
+
+.investing .main-investing  .main-investing-descritpion , .transmission .transmission-action p {
+    color: var(--color-para);
+    font-size: 16px;
+}
+
+.investing .main-investing  .main-investing-action {
+    padding: 17px 30px;
+    background: linear-gradient(-150deg , #18C8FF  , #933FFE 80%);
+    border-radius: 10px;
+    
+}
+
+
+
+/********** Customer ***********************/
+
+.customer , .cryto-investing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 185px;
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    
+}
+
+
+.cryto-investing {
+    flex-direction: row-reverse;
+}
+
+.customer-img  .background  , .cryto-investing .background   {
+    position: absolute;
+    top: -5%;
+    left: 0px;
+    z-index: -2;
+    width: 400px;
+    height: 600px;
+    filter: blur(5px);
+    background: linear-gradient(orangered  30% ,  rgb(255, 100, 50) 70%) ;
+
+}
+
+
+.cryto-investing .background {
+    right: 0;
+    left: auto;
+}
+ 
+.customer  .customer-img , .cryto-investing .cryto-investing-img  {
+    width: 275px;
+    margin-left: 172px;
+}
+
+.customer-img img , .cryto-investing .cryto-investing-img img {
+    width: 100%;
+}
+
+.customer .customer-img  .orbite ,  .cryto-investing .cryto-investing-img .orbite {
+    width: 172px;
+    height: 172px;
+    border-radius: 50%;
+    position: absolute;
+    z-index: -1;
+    top: 240px;
+    left: 175px;
+    background: linear-gradient(orangered  30% ,  rgba(175 , 0 ,0 ) 70%) ;
+}
+
+.cryto-investing .cryto-investing-img .orbite {
+    right:0 ;
+    top: 240px;
+    left: auto;
+}
+
+.customer .custormer-action , .cryto-investing .cryto-investing-action  {
+    width:580px ;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.customer .custormer-action .customer-action-descritpion , .cryto-investing .cryto-investing-action .cryto-investing-action-descritpion {
+    line-height: 150%;
+    font-size: 16px;
+    color: var(--color-para); 
+}
+
+
+.customer .custormer-action .customer-action-link , .cryto-investing .cryto-investing-action .cryto-investing-action-link{
+    margin-top: 16px;
+    padding: 17px 30px;
+    background: transparent;
+    border-radius: 10px;
+    border: 1px solid  white;
+    width: 156px;
+   
+}
+
+/******************************* Section Buy **************************************************/
+
+.buy{
+    padding-top: 100px;
+    padding-bottom: 150px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 46px;
+}
+
+.buy  .buy-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    width: 780px;
+}
+
+.buy  .buy-title h2 {
+    font-size: 50px;
+    font-weight: 900;
+    text-align: center;
+    line-height: 150%;
+}
+
+
+.buy  .buy-title p {
+    text-align: center;
+    color: var(--color-para); 
+    font-size: 16px;
+    width: 580px;
+}  
+
+
+.buy  .buy-title a {
+    margin-top: 16px;
+    color: rgba(185, 130, 255, 1);
+}
+
+.buy  .buy-title a:after {
+    content: " →";
+}
+
+table {
+    width: 1200px;
+    background-color: rgba(26, 27, 35, 1);
+    border-radius: 25px;
+    padding: 20px 0;
+    text-align: left;
+    font-size: 20px;
+    font-weight: 700;
+    border-spacing: 32px 0;
+}
+
+.diviser {
+    color: rgba(43, 44, 59, 1);
+    margin-bottom: 16px ;
+    margin-top: 16px;
+
+}
+
+.buy table tbody tr td:nth-of-type(1) {
+    width: 207px;
+    
+}
+
+.buy table tbody tr td:nth-of-type(2) {
+    width: 91px;
+ 
+ 
+}
+
+.buy table tbody tr td:nth-of-type(3) {
+    width: 231px;
+ 
+}
+
+.buy table tbody tr td:nth-of-type(4) {
+    width: 231px;
+}
+
+
+.buy table tbody tr td:nth-of-type(5) {
+    width: 213px;
+}
+
+.buy table tbody tr td p {
+    margin: 13px 0;
+}
+
+
+.buy table tbody tr td:nth-of-type(3) , .buy table tbody tr td:nth-of-type(4) , .buy table tbody tr td:nth-of-type(6)  {
+    text-align: right;
+
+}
+
+.buy table tbody tr td:nth-of-type(4) p {
+    color: rgba(13, 187, 124, 1);
+}
+
+
+.buy table tbody tr td:nth-of-type(2) p{
+    color: rgba(185, 130, 255, 1);
+}
+
+
+.cryto-investing .cryto-investing-action .cryto-investing-action-link {
+    text-align: center;
+    background: linear-gradient(-150deg , #18C8FF  , #933FFE 80%);
+}
+
+/******************* TRANSMISSION ************************************/
+
+.transmission {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px auto;
+}
+
+
+.transmission .transmission-action {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    position: relative;
+}
+
+.transmission .transmission-action i {
+    position: absolute;
+    top:168px;
+    left: 370px;
+    z-index: 1px;
+    color: rgba(86, 89, 118, 1);
+}
+
+.transmission .transmission-action input {
+    border-radius: 10px;
+    background-color: transparent;
+    padding: 17.5px 20px;
+    width: 304px;
+    border-width: 1px;
+    border-top-color: rgba(24, 200, 255, 1) ;
+    border-right-color: rgba(24, 200, 255, 1) ;
+    border-bottom-color: rgba(147, 63, 254, 1) ;
+    border-left-color: rgba(147, 63, 254, 1) ;
+    
+}
+
